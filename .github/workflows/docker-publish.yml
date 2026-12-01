@@ -38,8 +38,10 @@ jobs:
           images: ${{ env.REGISTRY }}/datagems-eosc/${{ env.IMAGE_NAME }}
           tags: |
             type=ref,event=tag
+          # The source label must point to the repository that builds the image (dg-aai), not to the image name.
+          # github.server_url/github.repository always resolves to the current repo, even after a rename.
           labels: |
-            org.opencontainers.image.source=https://github.com/datagems-eosc/datagems-aai
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
 
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
