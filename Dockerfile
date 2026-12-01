@@ -1,4 +1,4 @@
-FROM quay.io/keycloak/keycloak:26.8.1
+FROM quay.io/keycloak/keycloak:26.3.3
 
 USER root
 
