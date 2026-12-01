@@ -39,7 +39,7 @@ jobs:
           tags: |
             type=ref,event=tag
           labels: |
-            org.opencontainers.image.source=https://github.com/datagems-eosc/datagems-aai-theme
+            org.opencontainers.image.source=https://github.com/datagems-eosc/datagems-aai
 
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
